@@ -359,7 +359,7 @@ void MainWindow::setupMenus() {
         // Title and version
         QLabel* titleLabel = new QLabel(
             tr("<h2 style='margin:0;'>FKLatex</h2>"
-               "<p style='color:#666;'>Funky Koala LaTeX - WYSIWYG LaTeX Editor</p>"
+               "<p style='color:#666;'>Frisky Koala LaTeX - WYSIWYG LaTeX Editor</p>"
                "<p><b>Version %1</b></p>"
                "<p>A visual page layout editor that generates LaTeX code.</p>"
                "<p style='color:#888; font-size:10px;'>Built with Qt %2</p>")

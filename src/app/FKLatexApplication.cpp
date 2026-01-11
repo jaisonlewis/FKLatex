@@ -13,7 +13,7 @@ FKLatexApplication::FKLatexApplication(int& argc, char** argv)
     : QApplication(argc, argv)
 {
     setApplicationName("FKLatex");
-    setApplicationDisplayName("FKLatex - Funky Koala LaTeX");
+    setApplicationDisplayName("FKLatex - Frisky Koala LaTeX");
     setApplicationVersion("0.1.0");
     setOrganizationName("FKLatex");
     setOrganizationDomain("fklatex.org");

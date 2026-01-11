@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Funky Koala LaTeX - A WYSIWYG LaTeX Page Layout Editor</strong>
+  <strong>Frisky Koala LaTeX - A WYSIWYG LaTeX Page Layout Editor</strong>
 </p>
 
 <p align="center">
