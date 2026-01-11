@@ -169,7 +169,7 @@ Double-click any element to insert it into your document.
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/fklatex.git
+git clone https://github.com/jaisonlewis/FkLatex.git
 cd fklatex
 
 # Create build directory
@@ -193,7 +193,7 @@ cmake --build . --config Release
 sudo apt install qt6-base-dev qt6-tools-dev cmake build-essential
 
 # Clone and build
-git clone https://github.com/yourusername/fklatex.git
+git clone https://github.com/jaisonlewis/FkLatex.git
 cd fklatex
 mkdir build && cd build
 cmake ..

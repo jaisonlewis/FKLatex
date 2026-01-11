@@ -85,7 +85,7 @@ Priority: optional
 Architecture: $ARCH
 Depends: libqt6core6, libqt6gui6, libqt6widgets6, libqt6xml6, libqt6concurrent6
 Maintainer: FKLatex Contributors
-Homepage: https://github.com/yourusername/fklatex
+Homepage: https://github.com/jaisonlewis/FkLatex
 Description: WYSIWYG LaTeX Page Layout Editor
  FKLatex (Funky Koala LaTeX) is a visual page layout editor
  similar to QuarkXPress, Adobe InDesign, and Scribus - but
