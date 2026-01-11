@@ -1,0 +1,23 @@
+FKLatex - Funky Koala LaTeX
+Copyright 2025 FKLatex Contributors
+
+This product includes software developed by the FKLatex project.
+
+Third-Party Licenses:
+
+Qt Framework
+  Copyright (C) The Qt Company Ltd.
+  Licensed under LGPL v3 / Commercial License
+  https://www.qt.io/
+
+TikZ/PGF (LaTeX package used for positioning)
+  Copyright (C) Till Tantau and others
+  Licensed under LPPL / GPL
+  https://github.com/pgf-tikz/pgf
+
+Attribution Notice:
+If you fork or distribute this software, you must:
+1. Include this NOTICE file
+2. Retain all copyright notices
+3. Indicate any modifications made
+4. Provide attribution to "FKLatex" in your documentation or about screen

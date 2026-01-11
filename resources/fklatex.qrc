@@ -1,0 +1,12 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/icons">
+        <!-- Tool icons will be added here -->
+    </qresource>
+    <qresource prefix="/templates">
+        <!-- Document templates will be added here -->
+    </qresource>
+    <qresource prefix="/images">
+        <file>logo.jpg</file>
+    </qresource>
+</RCC>
